@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button"
 import Image from "next/image"
 import Link from "next/link"
-import { ArrowRight, Download } from "lucide-react"
+import { ArrowRight } from "lucide-react"
 
 export default function AboutPage() {
   return (
@@ -10,26 +10,21 @@ export default function AboutPage() {
         <div className="flex flex-col md:flex-row gap-8 items-center">
           <div className="rounded-full overflow-hidden border-4 border-primary/20 w-48 h-48 shrink-0">
             <Image
-              src="/asset/pf1.JPG?height=192&width=192"
-              alt="Profile picture"
+              src="/asset/pf1.JPG"
+              alt="Santosh Kumar Yadav"
               width={192}
               height={192}
               className="object-cover w-full h-full"
+              priority
             />
           </div>
 
           <div className="space-y-4 text-center md:text-left">
-            <h1 className="text-3xl font-bold tracking-tighter">Santosh kumar Yadav</h1>
-            <p className="text-xl text-gray-500">Front-End Developer</p>
+            <h1 className="text-3xl font-bold tracking-tighter">Santosh Kumar Yadav</h1>
+            <p className="text-xl text-gray-500">Full-Stack Web Developer</p>
             <div className="flex gap-4 justify-center md:justify-start">
-              {/* <Button asChild>
-                <Link href="/placeholder.svg" download="resume.pdf">
-                  <Download className="mr-2 h-4 w-4" />
-                  Download Resume
-                </Link>
-              </Button> */}
               <Button variant="outline" asChild>
-                <Link href="#contact">
+                <Link href="/#contact">
                   Contact Me
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
@@ -41,17 +36,15 @@ export default function AboutPage() {
         <div className="space-y-6">
           <h2 className="text-2xl font-bold tracking-tighter border-b pb-2">About Me</h2>
           <p className="text-gray-500">
-            I'm a passionate Front-End Developer with 3++ years of experience building modern web applications. I
-            specialize in React, Next.js, Node.js, and related technologies, focusing on creating performant, scalable,
-            and user-friendly applications.
+            I&apos;m a Full-Stack Web Developer with a B.Tech in Computer Science &amp; Engineering (7.58 CGPA, First
+            Division with Honours) and prior corporate experience working at Magic Software Pvt. Ltd. (via Myndtree
+            Business Services). I specialize in building responsive, reliable web applications with React, Next.js,
+            TypeScript, Node.js, Express, and SQL databases (MySQL &amp; PostgreSQL/Supabase).
           </p>
           <p className="text-gray-500">
-            With a background in computer science and a love for clean, efficient code, I approach each project with a
-            focus on maintainability and best practices. I enjoy solving complex problems and continuously learning new
-            technologies and techniques to improve my craft.
-          </p>
-          <p className="text-gray-500">
-            When I'm not coding, you can find me creating digiral art, reading tech blogs, or contributing to open-source projects.
+            During a planned career break, I focused on transitioning deeply into end-to-end product engineering —
+            completing hands-on full-stack training and shipping real-world applications including a Supabase-backed PDF
+            workspace, relational Express + Sequelize REST APIs, and modern Next.js applications.
           </p>
         </div>
 
@@ -60,34 +53,28 @@ export default function AboutPage() {
 
           <div className="space-y-8">
             <div className="space-y-2">
-              <div className="flex justify-between items-baseline">
-                <h3 className="text-xl font-medium">Software Developer I, H & S Solar Private Limited</h3>
-                <span className="text-sm text-gray-500">2023 - Present</span>
+              <div className="flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-1">
+                <h3 className="text-xl font-medium">Full-Stack Engineering Upskilling &amp; Independent Projects</h3>
+                <span className="text-sm text-gray-500">Sep 2023 – Present</span>
               </div>
               <p className="text-gray-500">
-                Lead development of multiple client projects using Next.js, TypeScript, and GraphQL. Implemented CI/CD
-                pipelines and mentored junior developers.
+                Dedicated career break focused on full-stack web engineering (Sharpener Tech backend/full-stack track &amp;
+                independent product builds). Built and deployed applications using Next.js 15/16, React 19, TypeScript,
+                Redux Toolkit (RTK Query), Node.js, Express 5, Sequelize, MySQL, and Supabase.
               </p>
             </div>
-{/* 
-            <div className="space-y-2">
-              <div className="flex justify-between items-baseline">
-                <h3 className="text-xl font-medium">Web Developer, Digital Solutions</h3>
-                <span className="text-sm text-gray-500">2018 - 2021</span>
-              </div>
-              <p className="text-gray-500">
-                Developed and maintained client websites using React and Node.js. Collaborated with designers to
-                implement responsive UI designs.
-              </p>
-            </div> */}
 
             <div className="space-y-2">
-              <div className="flex justify-between items-baseline">
-                <h3 className="text-xl font-medium">Software Developer, Magic Software</h3>
-                <span className="text-sm text-gray-500">2022 - 2023</span>
+              <div className="flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-1">
+                <h3 className="text-xl font-medium">
+                  DM Trainee — Myndtree Business Services (Client: Magic Software Pvt. Ltd.)
+                </h3>
+                <span className="text-sm text-gray-500">Jan 2022 – Aug 2023</span>
               </div>
               <p className="text-gray-500">
-                Assisted in mutiple project increasing production ecffient by 5% by making comprehension list of recurrent bug and there easy and avoidable solution. Participated in code reviews and testing.
+                Deployed at Magic Software Pvt. Ltd. (Noida) across multiple web and digital production workflows.
+                Monitored, debugged, and documented recurring issues with standardized solutions to improve team
+                efficiency, collaborated closely with QA testers, and helped onboard new team members.
               </p>
             </div>
           </div>
@@ -97,15 +84,16 @@ export default function AboutPage() {
           <h2 className="text-2xl font-bold tracking-tighter border-b pb-2">Education</h2>
 
           <div className="space-y-2">
-            <div className="flex justify-between items-baseline">
-              <h3 className="text-xl font-medium">BSc in Computer Science</h3>
-              <span className="text-sm text-gray-500">2016 - 2020</span>
+            <div className="flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-1">
+              <h3 className="text-xl font-medium">B.Tech in Computer Science &amp; Engineering</h3>
+              <span className="text-sm text-gray-500">2016 – 2020</span>
             </div>
-            <p className="text-gray-500">GL Bajaj Institute of Management and Research</p>
+            <p className="text-gray-500">
+              G.L. Bajaj Institute of Technology &amp; Management (AKTU) — CGPA: 7.58 / 10 (First Division with Honours)
+            </p>
           </div>
         </div>
       </div>
     </div>
   )
 }
-

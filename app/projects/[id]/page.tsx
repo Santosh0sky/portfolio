@@ -5,8 +5,9 @@ import Link from "next/link"
 import Image from "next/image"
 import { ArrowLeft, Github, LinkIcon } from "lucide-react"
 
-export default function ProjectPage({ params }: { params: { id: string } }) {
-  const project = sampleProjects.find((project) => project.id.toString() === params.id)
+export default async function ProjectPage({ params }: { params: Promise<{ id: string }> }) {
+  const { id } = await params
+  const project = sampleProjects.find((project) => project.id.toString() === id)
 
   if (!project) {
     notFound()

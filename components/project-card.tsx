@@ -4,12 +4,13 @@ import Image from "next/image"
 import Link from "next/link"
 import type { Project } from "@/lib/types"
 import { ArrowUpRight } from "lucide-react"
+import { memo } from "react"
 
 interface ProjectCardProps {
   project: Project
 }
 
-export function ProjectCard({ project }: ProjectCardProps) {
+export const ProjectCard = memo(function ProjectCard({ project }: ProjectCardProps) {
   return (
     <Card className="overflow-hidden flex flex-col h-full">
       <div className="relative aspect-video overflow-hidden">
@@ -19,6 +20,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
           width={600}
           height={340}
           className="object-cover w-full h-full transition-transform duration-300 hover:scale-105"
+          loading="lazy"
         />
       </div>
       <CardHeader className="p-4">
@@ -49,5 +51,5 @@ export function ProjectCard({ project }: ProjectCardProps) {
       </CardFooter>
     </Card>
   )
-}
+})
 

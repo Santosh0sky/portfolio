@@ -18,7 +18,7 @@ export default function Home() {
                 Hello, I'm <span className="text-primary">Santosh Kumar Yadav</span>
               </h1>
               <p className="max-w-[600px] text-gray-500 md:text-xl">
-                Front-End Developer specializing in modern web applications with React, Next.js, and Node.js
+                Full-Stack Web Developer specializing in modern web applications with React, Next.js, TypeScript, Node.js, and SQL
               </p>
             </div>
             <div className="flex gap-4">
@@ -90,13 +90,13 @@ export default function Home() {
                 "React",
                 "Next.js",
                 "TypeScript",
+                "JavaScript",
                 "Node.js",
                 "Express",
-                "MongoDB",
-                "PostgreSQL",
+                "MySQL",
+                "Supabase",
+                "Redux Toolkit",
                 "Tailwind CSS",
-                "Redux",
-                "GraphQL",
               ].map((skill) => (
                 <div
                   key={skill}

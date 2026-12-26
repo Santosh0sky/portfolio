@@ -21,6 +21,7 @@ const formSchema = z.object({
 export function ContactForm() {
   const [isSubmitting, setIsSubmitting] = useState(false)
   const [isSuccess, setIsSuccess] = useState(false)
+  const [errorMessage, setErrorMessage] = useState("")
 
   const form = useForm<z.infer<typeof formSchema>>({
     resolver: zodResolver(formSchema),
@@ -34,13 +35,19 @@ export function ContactForm() {
 
   async function onSubmit(values: z.infer<typeof formSchema>) {
     setIsSubmitting(true)
+    setErrorMessage("")
     try {
-      await sendContactForm(values)
-      form.reset()
-      setIsSuccess(true)
-      setTimeout(() => setIsSuccess(false), 5000)
+      const result = await sendContactForm(values)
+      if (result.success) {
+        form.reset()
+        setIsSuccess(true)
+        setTimeout(() => setIsSuccess(false), 5000)
+      } else {
+        setErrorMessage(result.error || "Failed to send message. Please try again.")
+      }
     } catch (error) {
       console.error("Error submitting form:", error)
+      setErrorMessage("An unexpected error occurred. Please try again later.")
     } finally {
       setIsSubmitting(false)
     }
@@ -60,6 +67,11 @@ export function ContactForm() {
         ) : (
           <Form {...form}>
             <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
+              {errorMessage && (
+                <div className="p-4 text-sm text-red-800 bg-red-100 rounded-lg border border-red-200">
+                  {errorMessage}
+                </div>
+              )}
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <FormField
                   control={form.control}

@@ -12,35 +12,44 @@ const contactFormSchema = z.object({
 })
 
 export async function sendContactForm(data: z.infer<typeof contactFormSchema>) {
-  // Validate the form data 
+  // Validate the form data
   const validatedFields = contactFormSchema.safeParse(data)
 
   if (!validatedFields.success) {
     return { success: false, error: "Invalid form data" }
   }
 
-  // In a real application, you would send an email or store in a database
-  // For now, we'll just simulate a delay
-  // re_SnNmCWZ4_AVdmQCjXPTKNWmcMQhyK17ED
-  await new Promise((resolve) => setTimeout(resolve, 1500))
+  try {
+    const apiKey = process.env.RESEND_API_KEY
+    const contactEmail = process.env.CONTACT_EMAIL || 'santosh.kr.yd.sky@gmail.com'
 
+    if (!apiKey) {
+      console.error("RESEND_API_KEY is not configured")
+      return { success: false, error: "Email service is not configured" }
+    }
 
+    const resend = new Resend(apiKey)
 
-const resend = new Resend('re_SnNmCWZ4_AVdmQCjXPTKNWmcMQhyK17ED');
+    await resend.emails.send({
+      from: 'onboarding@resend.dev', // Resend requires a verified sender
+      to: contactEmail,
+      subject: `${validatedFields.data.subject} - from ${validatedFields.data.name}`,
+      html: `
+        <h2>New Contact Form Submission</h2>
+        <p><strong>Name:</strong> ${validatedFields.data.name}</p>
+        <p><strong>Email:</strong> ${validatedFields.data.email}</p>
+        <p><strong>Subject:</strong> ${validatedFields.data.subject}</p>
+        <p><strong>Message:</strong></p>
+        <p>${validatedFields.data.message}</p>
+      `,
+      replyTo: validatedFields.data.email
+    })
 
-console.log(validatedFields,"--",data,"--",contactFormSchema);
-
-resend.emails.send({
-  from: validatedFields.data.email,
-  to: 'ssantosh.kr.yd.sky@gmail.com',
-  subject: validatedFields.data.subject,
-  html: validatedFields.data.message
-});
-
-  // This would be where you would call your email service or database
-  console.log("Form submission:", validatedFields.data)
-
-  revalidatePath("/")
-  return { success: true }
+    revalidatePath("/")
+    return { success: true }
+  } catch (error) {
+    console.error("Error sending email:", error)
+    return { success: false, error: "Failed to send message. Please try again." }
+  }
 }
 

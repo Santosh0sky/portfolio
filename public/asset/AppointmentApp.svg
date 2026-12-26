@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="340" fill="url(#bg2)"/>
+  <rect x="44" y="42" width="512" height="256" rx="14" fill="#0f172a" stroke="#10b981" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="72" y="92" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">FULL-STACK WEB APPLICATION</text>
+  <text x="72" y="130" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">Appointment Booking System</text>
+  <text x="72" y="164" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="14">React 19 + Vite  •  Node.js + Express 5  •  Sequelize + MySQL</text>
+  <rect x="72" y="192" width="144" height="72" rx="8" fill="#1e293b"/>
+  <text x="88" y="220" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Frontend</text>
+  <text x="88" y="242" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">React 19 + Vite</text>
+  <rect x="230" y="192" width="144" height="72" rx="8" fill="#1e293b"/>
+  <text x="246" y="220" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">MVC REST API</text>
+  <text x="246" y="242" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">Express 5 + CRUD</text>
+  <rect x="388" y="192" width="144" height="72" rx="8" fill="#1e293b"/>
+  <text x="404" y="220" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Database</text>
+  <text x="404" y="242" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">Sequelize + MySQL</text>
+</svg>
