@@ -35,7 +35,14 @@ export default async function ProjectPage({ params }: { params: Promise<{ id: st
           </div>
 
           <div className="space-y-4">
-            <h1 className="text-3xl font-bold tracking-tighter">{project.title}</h1>
+            <div className="flex flex-wrap items-center gap-3">
+              <h1 className="text-3xl font-bold tracking-tighter">{project.title}</h1>
+              {project.category && (
+                <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm font-medium">
+                  {project.category}
+                </span>
+              )}
+            </div>
             <div className="flex flex-wrap gap-2">
               {project.technologies.map((tech) => (
                 <span key={tech} className="px-3 py-1 bg-muted rounded-full text-sm">
@@ -44,6 +51,17 @@ export default async function ProjectPage({ params }: { params: Promise<{ id: st
               ))}
             </div>
             <p className="text-lg text-gray-500">{project.description}</p>
+
+            {project.highlights && project.highlights.length > 0 && (
+              <div className="space-y-2 pt-2">
+                <h2 className="text-xl font-semibold tracking-tight">Key Engineering Highlights</h2>
+                <ul className="list-disc pl-5 space-y-1.5 text-gray-500">
+                  {project.highlights.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </div>
+            )}
 
             <div className="flex gap-4 pt-4">
               {project.githubUrl && (

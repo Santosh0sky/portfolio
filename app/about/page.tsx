@@ -37,14 +37,14 @@ export default function AboutPage() {
           <h2 className="text-2xl font-bold tracking-tighter border-b pb-2">About Me</h2>
           <p className="text-gray-500">
             I&apos;m a Full-Stack Web Developer with a B.Tech in Computer Science &amp; Engineering (7.58 CGPA, First
-            Division with Honours) and prior corporate experience working at Magic Software Pvt. Ltd. (via Myndtree
-            Business Services). I specialize in building responsive, reliable web applications with React, Next.js,
-            TypeScript, Node.js, Express, and SQL databases (MySQL &amp; PostgreSQL/Supabase).
+            Division with Honours) and prior corporate IT experience at Magic Software Pvt. Ltd. (via Myndtree
+            Business Services). I build end-to-end web applications, responsive UIs, and relational REST APIs using
+            React, Next.js, TypeScript, Node.js, Express, Sequelize, MySQL, and PostgreSQL/Supabase.
           </p>
           <p className="text-gray-500">
-            During a planned career break, I focused on transitioning deeply into end-to-end product engineering —
-            completing hands-on full-stack training and shipping real-world applications including a Supabase-backed PDF
-            workspace, relational Express + Sequelize REST APIs, and modern Next.js applications.
+            During a planned career break, I focused exclusively on full-stack software engineering — completing
+            hands-on training and shipping real-world applications including a Supabase-backed PDF workspace,
+            full-stack React + Express + MySQL CRUD apps, and modular Node.js REST APIs.
           </p>
         </div>
 
@@ -67,14 +67,15 @@ export default function AboutPage() {
             <div className="space-y-2">
               <div className="flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-1">
                 <h3 className="text-xl font-medium">
-                  DM Trainee — Myndtree Business Services (Client: Magic Software Pvt. Ltd.)
+                  DM Trainee (Web &amp; Digital Delivery) — Myndtree Business Services (Client: Magic Software Pvt. Ltd.)
                 </h3>
                 <span className="text-sm text-gray-500">Jan 2022 – Aug 2023</span>
               </div>
               <p className="text-gray-500">
-                Deployed at Magic Software Pvt. Ltd. (Noida) across multiple web and digital production workflows.
-                Monitored, debugged, and documented recurring issues with standardized solutions to improve team
-                efficiency, collaborated closely with QA testers, and helped onboard new team members.
+                Deployed at Magic Software Pvt. Ltd. (Noida) across multiple web and digital delivery projects.
+                Maintained cross-browser and cross-platform compatibility, resolved recurring technical issues with a
+                reusable resolution knowledge base, collaborated with engineering teams ahead of releases, and helped
+                onboard new team members.
               </p>
             </div>
           </div>

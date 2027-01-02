@@ -17,8 +17,8 @@ export default function Home() {
               <h1 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
                 Hello, I'm <span className="text-primary">Santosh Kumar Yadav</span>
               </h1>
-              <p className="max-w-[600px] text-gray-500 md:text-xl">
-                Full-Stack Web Developer specializing in modern web applications with React, Next.js, TypeScript, Node.js, and SQL
+              <p className="max-w-[650px] text-gray-500 md:text-xl">
+                Full-Stack Web Developer building end-to-end web applications and REST APIs with React, Next.js, TypeScript, Node.js, Express, MySQL, and Supabase
               </p>
             </div>
             <div className="flex gap-4">
@@ -91,12 +91,17 @@ export default function Home() {
                 "Next.js",
                 "TypeScript",
                 "JavaScript",
-                "Node.js",
-                "Express",
-                "MySQL",
-                "Supabase",
                 "Redux Toolkit",
+                "Node.js",
+                "Express.js",
+                "REST APIs",
+                "Sequelize ORM",
+                "MySQL",
+                "PostgreSQL",
+                "Supabase",
                 "Tailwind CSS",
+                "Git & GitHub",
+                "Vercel",
               ].map((skill) => (
                 <div
                   key={skill}

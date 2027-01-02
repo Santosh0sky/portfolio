@@ -24,7 +24,12 @@ export const ProjectCard = memo(function ProjectCard({ project }: ProjectCardPro
         />
       </div>
       <CardHeader className="p-4">
-        <div className="space-y-1">
+        <div className="space-y-1.5">
+          {project.category && (
+            <span className="inline-block px-2 py-0.5 bg-primary/10 text-primary rounded-full text-xs font-medium">
+              {project.category}
+            </span>
+          )}
           <h3 className="font-bold text-xl truncate">{project.title}</h3>
           <div className="flex flex-wrap gap-1">
             {project.technologies.slice(0, 3).map((tech) => (

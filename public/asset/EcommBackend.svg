@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340">
+  <defs>
+    <linearGradient id="bgEcomm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c2d12"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="340" fill="url(#bgEcomm)"/>
+  <rect x="44" y="42" width="512" height="256" rx="14" fill="#0f172a" stroke="#fb923c" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="72" y="92" fill="#fb923c" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">BACKEND REST API • LAYERED ARCHITECTURE</text>
+  <text x="72" y="130" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">E-Commerce Backend API</text>
+  <text x="72" y="164" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="14">Node.js • Express 5 • Service Layer • AppError Middleware</text>
+  <rect x="72" y="194" width="102" height="58" rx="8" fill="#1e293b"/>
+  <text x="95" y="228" fill="#fdba74" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Routes</text>
+  <rect x="190" y="194" width="102" height="58" rx="8" fill="#1e293b"/>
+  <text x="205" y="228" fill="#fdba74" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Controllers</text>
+  <rect x="308" y="194" width="102" height="58" rx="8" fill="#1e293b"/>
+  <text x="328" y="228" fill="#fdba74" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Services</text>
+  <rect x="426" y="194" width="102" height="58" rx="8" fill="#1e293b"/>
+  <text x="444" y="228" fill="#fdba74" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">AppError</text>
+</svg>

@@ -9,9 +9,9 @@ import { Footer } from "@/components/footer"
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Santosh Kumar Yadav Portfolio",
-  description: "Personal portfolio showcasing my projects and skills as a Full-Stack Developer",
-  generator: 'v0.dev'
+  title: "Santosh Kumar Yadav — Full-Stack Web Developer",
+  description:
+    "Full-Stack Web Developer portfolio showcasing end-to-end applications built with React, Next.js, TypeScript, Node.js, Express, MySQL, and Supabase.",
 }
 
 export default function RootLayout({

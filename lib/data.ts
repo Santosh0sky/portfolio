@@ -4,8 +4,14 @@ export const sampleProjects: Project[] = [
   {
     id: 1,
     title: "PDF Workspace — Uploader & Annotator",
+    category: "Full-Stack",
     description:
       "Full-stack PDF management platform featuring Supabase SSR authentication, folder organization, drag-and-drop uploads, zoom/rotate viewer, annotations, dark/light themes, and RTK Query API caching.",
+    highlights: [
+      "Built Next.js 16 App Router REST endpoints (/api/pdfs, /api/folders, /api/annotations, /api/auth/logout) backed by Supabase PostgreSQL & Storage",
+      "Integrated Redux Toolkit & RTK Query for automatic client caching and optimistic UI synchronization",
+      "Implemented interactive PDF rendering and persistent annotations using pdfjs-dist, pdf-lib, and Zod validation",
+    ],
     technologies: ["Next.js 16", "TypeScript", "React 19", "Supabase", "RTK Query", "Tailwind CSS"],
     image: "/asset/PdfUploader.svg",
     githubUrl: "https://github.com/Santosh0sky/pdfuploader",
@@ -14,49 +20,77 @@ export const sampleProjects: Project[] = [
   {
     id: 2,
     title: "Appointment Booking System",
+    category: "Full-Stack",
     description:
       "Full-stack appointment scheduling web app combining a React 19 + Vite frontend with an MVC Node.js, Express 5, Sequelize ORM, and MySQL REST API backend.",
+    highlights: [
+      "Engineered clean MVC backend architecture (controllers, models, routes, utils/dbConnection) with MySQL health checks",
+      "Implemented end-to-end CRUD appointment workflows (create, list, edit, delete) with CORS-enabled API integration",
+      "Built responsive React 19 + Vite booking forms and live schedule list components",
+    ],
     technologies: ["React 19", "Node.js", "Express 5", "Sequelize", "MySQL", "Vite"],
     image: "/asset/AppointmentApp.svg",
     githubUrl: "https://github.com/Santosh0sky/appointmentBookingApp",
   },
   {
     id: 3,
+    title: "Cricket Player Info & Career Stats",
+    category: "Full-Stack",
+    description:
+      "Full-stack player directory and career statistics manager pairing a React 19 frontend with a Node.js, Express 5, Sequelize ORM, and MySQL REST API supporting CRUD operations and live search.",
+    highlights: [
+      "Designed relational Players table tracking matches, runs, fifties, centuries, wickets, and career profiles",
+      "Built dedicated REST endpoints (/api/players, /api/players/search, /api/players/:id) with Sequelize ORM",
+      "Connected React 19 frontend for instant player search, profile creation, inline editing, and deletion",
+    ],
+    technologies: ["React 19", "Node.js", "Express 5", "Sequelize", "MySQL", "REST API"],
+    image: "/asset/PlayerInfo.svg",
+    githubUrl: "https://github.com/Santosh0sky/playersInfo",
+  },
+  {
+    id: 4,
     title: "Bus Booking & Payment REST API",
+    category: "Backend",
     description:
       "Relational backend service engineered with Node.js, Express 5, Sequelize ORM, and MySQL modeling Users, Buses, Bookings, and Payments with modular controllers and routes.",
+    highlights: [
+      "Modeled foreign-key relational associations linking Users, Buses, Bookings, and Payments in MySQL",
+      "Implemented seat-availability filtering (/buses/available/:seats) and joined user/bus booking lookups",
+      "Added idempotent sample data seeding and modular controller/route separation",
+    ],
     technologies: ["Node.js", "Express 5", "Sequelize", "MySQL", "REST API"],
     image: "/asset/BusBooking.svg",
     githubUrl: "https://github.com/Santosh0sky/busbooking",
   },
   {
-    id: 4,
-    title: "Destination Picker App",
+    id: 5,
+    title: "E-Commerce Layered Backend API",
+    category: "Backend",
     description:
-      "Geolocation-aware trip planner that sorts travel destinations by distance from the user's current location with interactive add/remove trip list management.",
+      "Modular Node.js + Express 5 e-commerce backend demonstrating strict layered architecture (routes → controllers → services) and centralized operational error handling via custom AppError middleware.",
+    highlights: [
+      "Structured decoupled routes, controllers, and service layers across Users, Products, and Cart domains",
+      "Implemented centralized global Express error middleware with a reusable AppError class",
+      "Built clean RESTful resource routing designed for seamless SQL/ORM persistence scaling",
+    ],
+    technologies: ["Node.js", "Express 5", "Layered Architecture", "REST API", "Error Middleware"],
+    image: "/asset/EcommBackend.svg",
+    githubUrl: "https://github.com/Santosh0sky/ecommbackend",
+  },
+  {
+    id: 6,
+    title: "Destination Picker App",
+    category: "Frontend",
+    description:
+      "Geolocation-aware trip planner that sorts travel destinations by distance from the user's current location with interactive add/remove trip list management and browser persistence.",
+    highlights: [
+      "Integrated browser Geolocation API to dynamically rank destinations by proximity",
+      "Built custom confirmation modal with auto-confirm progress timer and localStorage state persistence",
+      "Deployed live on Vercel with fast Vite bundling and responsive UI",
+    ],
     technologies: ["React", "JavaScript", "Tailwind CSS", "Vite", "Vercel"],
     image: "/asset/DestinationPicker.png",
     githubUrl: "https://github.com/Santosh0sky/destinationPicker",
     liveUrl: "https://destination-picker-zeta.vercel.app/",
-  },
-  {
-    id: 5,
-    title: "Project Management System",
-    description:
-      "Interactive project and task tracking web application supporting project creation, task lists, and clean component-driven state updates.",
-    technologies: ["React", "JavaScript", "Tailwind CSS", "Vercel"],
-    image: "/asset/ProjectManage.png",
-    githubUrl: "https://github.com/Santosh0sky/ReactProjectManger",
-    liveUrl: "https://react-project-manger.vercel.app/",
-  },
-  {
-    id: 6,
-    title: "Online Shop Demo App",
-    description:
-      "E-commerce storefront demo featuring responsive product catalog browsing and interactive shopping cart management.",
-    technologies: ["React", "JavaScript", "Tailwind CSS", "Vercel"],
-    image: "/asset/OnlineShop.png",
-    githubUrl: "https://github.com/Santosh0sky/onlineShopDemo",
-    liveUrl: "https://online-shop-demo-gamma.vercel.app/",
   },
 ]
