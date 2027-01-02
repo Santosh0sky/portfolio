@@ -3,6 +3,22 @@ import type { Project } from "./types"
 export const sampleProjects: Project[] = [
   {
     id: 1,
+    title: "SKY Market Terminal — Trading & Analytics",
+    category: "Full-Stack",
+    description:
+      "Bloomberg-inspired keyboard-first, multi-panel full-stack trading & market intelligence terminal covering NSE India, NASDAQ US, and 24×7 Crypto with 60 FPS live candlestick charting, WebSocket streaming, paper-trading OMS/matching engine, and Dual-Balance P&L ledger.",
+    highlights: [
+      "Built a TypeScript monorepo (@sky/shared, @sky/server, @sky/web) with Next.js 15, TradingView Lightweight Charts, Zustand + requestAnimationFrame 60 FPS tick batching, and 12 Bloomberg-style modules (GP, MON, OB, ORD, PORT, BLOT, DES, FA, SCAN, NEWS, ALRT, HELP)",
+      "Engineered Express 5 + ws WebSocket Gateway, Pre-Trade Risk Controls (Idempotency-Key, ±20% circuit band), FIFO Limit & Stop-Loss matching engine, decimal.js Dual-Balance Cash Ledger, and WORM Audit Logs",
+      "Shipped 1-Click Demo login, GitHub Actions CI, Prisma/TimescaleDB + Docker production blueprints, and resilient live deployment on Vercel",
+    ],
+    technologies: ["Next.js 15", "TypeScript", "WebSockets", "Node.js", "Express 5", "Zustand", "Lightweight Charts"],
+    image: "/asset/SkyTerminal.svg",
+    githubUrl: "https://github.com/Santosh0sky/sky-terminal",
+    liveUrl: "https://sky-terminal.vercel.app/",
+  },
+  {
+    id: 2,
     title: "PDF Workspace — Uploader & Annotator",
     category: "Full-Stack",
     description:
@@ -18,7 +34,7 @@ export const sampleProjects: Project[] = [
     liveUrl: "https://v0-pdf-upload-viewer.vercel.app/",
   },
   {
-    id: 2,
+    id: 3,
     title: "Appointment Booking System",
     category: "Full-Stack",
     description:
@@ -33,7 +49,7 @@ export const sampleProjects: Project[] = [
     githubUrl: "https://github.com/Santosh0sky/appointmentBookingApp",
   },
   {
-    id: 3,
+    id: 4,
     title: "Cricket Player Info & Career Stats",
     category: "Full-Stack",
     description:
@@ -48,7 +64,7 @@ export const sampleProjects: Project[] = [
     githubUrl: "https://github.com/Santosh0sky/playersInfo",
   },
   {
-    id: 4,
+    id: 5,
     title: "Bus Booking & Payment REST API",
     category: "Backend",
     description:
@@ -63,7 +79,7 @@ export const sampleProjects: Project[] = [
     githubUrl: "https://github.com/Santosh0sky/busbooking",
   },
   {
-    id: 5,
+    id: 6,
     title: "E-Commerce Layered Backend API",
     category: "Backend",
     description:
@@ -76,21 +92,5 @@ export const sampleProjects: Project[] = [
     technologies: ["Node.js", "Express 5", "Layered Architecture", "REST API", "Error Middleware"],
     image: "/asset/EcommBackend.svg",
     githubUrl: "https://github.com/Santosh0sky/ecommbackend",
-  },
-  {
-    id: 6,
-    title: "Destination Picker App",
-    category: "Frontend",
-    description:
-      "Geolocation-aware trip planner that sorts travel destinations by distance from the user's current location with interactive add/remove trip list management and browser persistence.",
-    highlights: [
-      "Integrated browser Geolocation API to dynamically rank destinations by proximity",
-      "Built custom confirmation modal with auto-confirm progress timer and localStorage state persistence",
-      "Deployed live on Vercel with fast Vite bundling and responsive UI",
-    ],
-    technologies: ["React", "JavaScript", "Tailwind CSS", "Vite", "Vercel"],
-    image: "/asset/DestinationPicker.png",
-    githubUrl: "https://github.com/Santosh0sky/destinationPicker",
-    liveUrl: "https://destination-picker-zeta.vercel.app/",
   },
 ]

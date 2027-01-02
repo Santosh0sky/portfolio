@@ -43,8 +43,9 @@ export default function AboutPage() {
           </p>
           <p className="text-gray-500">
             During a planned career break, I focused exclusively on full-stack software engineering — completing
-            hands-on training and shipping real-world applications including a Supabase-backed PDF workspace,
-            full-stack React + Express + MySQL CRUD apps, and modular Node.js REST APIs.
+            hands-on training and shipping real-world systems including a Bloomberg-inspired real-time WebSocket
+            trading terminal (SKY Market Terminal), a Supabase-backed PDF workspace, JWT-authenticated full-stack
+            React + Express + MySQL apps, and modular Node.js REST APIs.
           </p>
         </div>
 

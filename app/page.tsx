@@ -91,17 +91,17 @@ export default function Home() {
                 "Next.js",
                 "TypeScript",
                 "JavaScript",
-                "Redux Toolkit",
+                "Zustand / Redux",
                 "Node.js",
                 "Express.js",
+                "WebSockets",
                 "REST APIs",
-                "Sequelize ORM",
+                "Sequelize / Prisma",
                 "MySQL",
                 "PostgreSQL",
                 "Supabase",
                 "Tailwind CSS",
-                "Git & GitHub",
-                "Vercel",
+                "Git & CI/CD",
               ].map((skill) => (
                 <div
                   key={skill}
