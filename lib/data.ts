@@ -22,13 +22,13 @@ export const sampleProjects: Project[] = [
     title: "Appointment Booking System",
     category: "Full-Stack",
     description:
-      "Full-stack appointment scheduling web app combining a React 19 + Vite frontend with an MVC Node.js, Express 5, Sequelize ORM, and MySQL REST API backend.",
+      "Full-stack appointment scheduling platform pairing a React 19 + Vite dashboard with a JWT-authenticated Node.js, Express 5, Sequelize ORM, and MySQL REST API.",
     highlights: [
-      "Engineered clean MVC backend architecture (controllers, models, routes, utils/dbConnection) with MySQL health checks",
-      "Implemented end-to-end CRUD appointment workflows (create, list, edit, delete) with CORS-enabled API integration",
-      "Built responsive React 19 + Vite booking forms and live schedule list components",
+      "Implemented JWT Bearer authentication with salted scrypt password hashing (/api/auth/register, /login, /me) and owner-scoped booking access",
+      "Built server-side search, status filtering (scheduled/completed/cancelled), pagination, summary KPIs, and an OpenAPI 3.0 spec at /api/docs",
+      "Engineered relational Users <-> Appointments Sequelize models, centralized AppError handling, env-driven config, and Render deployment blueprint",
     ],
-    technologies: ["React 19", "Node.js", "Express 5", "Sequelize", "MySQL", "Vite"],
+    technologies: ["React 19", "Node.js", "Express 5", "Sequelize", "MySQL", "JWT", "Vite"],
     image: "/asset/AppointmentApp.svg",
     githubUrl: "https://github.com/Santosh0sky/appointmentBookingApp",
   },
